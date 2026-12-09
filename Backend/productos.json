@@ -1,0 +1,26 @@
+[{
+    "id": 1,
+    "nombre": "Paracetamol",
+    "descripcion": "Marca 2, Analgésico y antipirético",
+    "precio": 5.99,
+    "stock": 100
+} ,
+{
+     "id": 2,
+    "nombre": "Ibuprofeno",
+    "descripcion": "Antiinflamatorio no esteroideo",
+    "precio": 7.99,
+    "stock": 50
+}, {
+    "id": 3,
+    "nombre": "Amoxicilina",
+    "descripcion": "Antibiótico de amplio espectro",
+    "precio": 12.99,
+    "stock": 30
+}, {
+    "id": 4,
+    "nombre": "Paracetamol",
+    "descripcion": "Marca 1, Analgésico y antipirético",
+    "precio": 10.50,
+    "stock": 75
+}]

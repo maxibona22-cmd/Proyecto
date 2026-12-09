@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1796656336248,
+    "nombre": "Julian",
+    "apellido": "Fernandez",
+    "email": "julifernandez@gmail.com",
+    "contraseña": "1234"
+  },
+  {
+    "id": 1796669504894,
+    "nombre": "Daniel ",
+    "apellido": "Gonzales",
+    "email": "danigon@gmail.com",
+    "contraseña": "1256"
+  },
+  {
+    "id": 1796757056182,
+    "nombre": "Pepe",
+    "apellido": "Fernandez",
+    "email": "pepefernan@gmail.com",
+    "contraseña": "1234"
+  },
+  {
+    "id": 1796762972937,
+    "nombre": "Manuel",
+    "apellido": "Lopez",
+    "email": "manulopez@gmail.com",
+    "contraseña": "1345"
+  }
+]
